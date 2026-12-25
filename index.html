@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Makmal Matematik Interaktif (12 Tahun)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div>
+        <strong>📘 Makmal Matematik Interaktif</strong><br />
+        <small class="subtitle">Latihan & Kuiz Buku Teks (12 Tahun)</small>
+      </div>
+      <select class="chapter-select" id="chapterSelect" onchange="loadChapter(this.value)"></select>
+    </header>
+
+    <div class="stage-banner">
+      <div class="stage-pill active" id="pillLearn">📖 Tahap 1: Belajar Berpandu (5 Soalan)</div>
+      <div class="stage-pill" id="pillQuiz">🏆 Tahap 2: Kuiz Bab (10 Soalan)</div>
+    </div>
+
+    <div class="card">
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      <div id="contentArea"></div>
+    </div>
+  </div>
+
+  <script src="chapters.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
