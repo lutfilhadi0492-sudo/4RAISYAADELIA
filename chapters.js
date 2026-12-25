@@ -1,68 +1,116 @@
 const textbook = [
   {
-    title: "Bab 1: Nisbah dan Kadaran",
+    title: "Tajuk 1: Nombor dan Operasi",
     lessons: [
       {
-        q: "Latihan 1: Adam dan Raisya berkongsi RM 60 mengikut nisbah 2 : 3. Berapakah wang yang Raisya dapat?",
-        visual: `
-          <div>Jumlah = <strong>RM 60</strong> dibahagikan kepada <strong>5 bahagian sama besar</strong> (2 + 3)</div>
-          <div class="bar-row">
-            <div class="seg" style="background:#38bdf8; color:#0f172a;">Adam</div>
-            <div class="seg" style="background:#38bdf8; color:#0f172a;">Adam</div>
-            <div class="seg" style="background:#a855f7;">Raisya</div>
-            <div class="seg" style="background:#a855f7;">Raisya</div>
-            <div class="seg" style="background:#a855f7;">Raisya</div>
-          </div>
-        `,
-        guide: "<strong>🧭 Langkah Penyelesaian:</strong><br>1. Tambah semua bahagian nisbah: 2 + 3 = 5 bahagian.<br>2. Cari nilai untuk 1 bahagian: RM 60 ÷ 5 = RM 12.<br>3. Raisya ada 3 bahagian: 3 × RM 12.",
-        options: ["RM 24", "RM 36", "RM 30", "RM 20"],
+        q: "Latihan 1: Nyatakan 2.45 juta dalam nombor bulat.",
+        visual: "<div>1 juta = <strong>1,000,000</strong> &nbsp;|&nbsp; Gerakkan titik perpuluhan <strong>6 langkah ke kanan</strong>.</div>",
+        guide: "<strong>🧭 Langkah Penyelesaian:</strong><br>1. Darabkan dengan 1,000,000: 2.45 × 1,000,000.<br>2. Gerakkan titik perpuluhan 6 tempat ke kanan: 2,450,000.",
+        options: ["245,000", "2,450,000", "24,500,000", "2,045,000"],
         ans: 1,
-        explain: "1 bahagian = RM 12. Raisya mendapat 3 bahagian, jadi 3 × RM 12 = RM 36."
+        explain: "2.45 × 1,000,000 = 2,450,000."
       },
       {
-        q: "Latihan 2: Permudahkan nisbah 18 : 24 kepada bentuk termudah.",
-        visual: "<div>Bahagikan kedua-dua nombor <strong>18</strong> dan <strong>24</strong> dengan nombor sepunya terbesar (6).</div>",
-        guide: "<strong>🧭 Langkah Penyelesaian:</strong><br>1. 18 ÷ 6 = 3.<br>2. 24 ÷ 6 = 4.",
-        options: ["2 : 3", "3 : 4", "6 : 8", "9 : 12"],
+        q: "Latihan 2: Tukarkan 3 1/4 juta kepada nombor bulat.",
+        visual: "<div>Pecahkan kepada dua bahagian: <strong>3 juta</strong> + <strong>1/4 juta</strong> (1,000,000 ÷ 4)</div>",
+        guide: "<strong>🧭 Langkah Penyelesaian:</strong><br>1. 3 juta = 3,000,000.<br>2. 1/4 juta = 1,000,000 ÷ 4 = 250,000.<br>3. Tambahkan kedua-duanya: 3,000,000 + 250,000.",
+        options: ["3,140,000", "3,250,000", "3,500,000", "3,750,000"],
         ans: 1,
-        explain: "Apabila kedua-dua nombor dibahagikan dengan 6, nisbah termudahnya ialah 3 : 4."
+        explain: "3,000,000 + 250,000 = 3,250,000."
       },
       {
-        q: "Latihan 3: Bancuhan air menggunakan 2 cawan sirap untuk 5 cawan air. Jika guna 10 cawan sirap, berapa cawan air diperlukan?",
-        visual: "<div>Sirap <strong>2 : 5</strong> Air &nbsp;→&nbsp; <strong>10 : ?</strong> (Darab kedua-duanya dengan 5)</div>",
-        guide: "<strong>🧭 Langkah Penyelesaian:</strong><br>1. Sirap bertambah 5 kali ganda (10 ÷ 2 = 5).<br>2. Darabkan sukatan air dengan 5 juga: 5 × 5.",
-        options: ["15 cawan", "20 cawan", "25 cawan", "50 cawan"],
+        q: "Latihan 3: Antara berikut, yang manakah nombor perdana?",
+        visual: "<div><strong>Nombor Perdana:</strong> Hanya boleh dibahagi tepat dengan <strong>1</strong> dan <strong>dirinya sendiri</strong> (lebih besar daripada 1).</div>",
+        guide: "<strong>🧭 Langkah Penyelesaian:</strong><br>1. 21 boleh dibahagi dengan 3 dan 7 (bukan perdana).<br>2. 27 boleh dibahagi dengan 3 dan 9.<br>3. 29 hanya boleh dibahagi dengan 1 dan 29.<br>4. 33 boleh dibahagi dengan 3 dan 11.",
+        options: ["21", "27", "29", "33"],
         ans: 2,
-        explain: "5 × 5 = 25 cawan air diperlukan supaya rasa air tetap sama."
+        explain: "29 ialah nombor perdana kerana tiada nombor lain selain 1 dan 29 yang boleh membahagikannya tepat."
       },
       {
-        q: "Latihan 4: Dalam sebuah kelas seramai 35 orang murid, nisbah murid lelaki kepada perempuan ialah 3 : 4. Berapakah bilangan murid lelaki?",
-        visual: "<div>Jumlah murid = <strong>35 orang</strong> | Jumlah bahagian = <strong>3 + 4 = 7</strong></div>",
-        guide: "<strong>🧭 Langkah Penyelesaian:</strong><br>1. 1 bahagian = 35 ÷ 7 = 5 orang murid.<br>2. Murid lelaki ada 3 bahagian = 3 × 5.",
-        options: ["12 orang", "15 orang", "20 orang", "21 orang"],
-        ans: 1,
-        explain: "1 bahagian = 5 orang. Murid lelaki = 3 × 5 = 15 orang."
+        q: "Latihan 4: Hitung: 450,000 + 1.2 juta × 3 = ?",
+        visual: "<div>⚠️ <strong>Peraturan BODMAS:</strong> Selesaikan operasi <strong>DARAB (×)</strong> dahulu sebelum TAMBAH (+)!</div>",
+        guide: "<strong>🧭 Langkah Penyelesaian:</strong><br>1. Tukar 1.2 juta = 1,200,000.<br>2. Darab dahulu: 1,200,000 × 3 = 3,600,000.<br>3. Tambah: 450,000 + 3,600,000.",
+        options: ["4,050,000", "4,950,000", "3,650,000", "1,650,000"],
+        ans: 0,
+        explain: "1,200,000 × 3 = 3,600,000. Kemudian 450,000 + 3,600,000 = 4,050,000."
       },
       {
-        q: "Latihan 5: Ali dan Sara berkongsi pelekat mengikut nisbah 4 : 7. Sara mendapat 18 keping LEBIH daripada Ali. Berapakah pelekat Ali?",
-        visual: "<div>Sara ada <strong>3 bahagian lebih</strong> (7 − 4 = 3) yang bersamaan dengan <strong>18 pelekat</strong>.</div>",
-        guide: "<strong>🧭 Langkah Penyelesaian:</strong><br>1. Beza bahagian = 7 − 4 = 3 bahagian.<br>2. 1 bahagian = 18 ÷ 3 = 6 pelekat.<br>3. Ali ada 4 bahagian = 4 × 6.",
-        options: ["18 keping", "24 keping", "30 keping", "42 keping"],
+        q: "Latihan 5: Sebuah kilang menghasilkan 1.8 juta sarung tangan dan membungkusnya sama banyak ke dalam 60 kotak. Berapa keping dalam setiap kotak?",
+        visual: "<div>Jumlah = <strong>1,800,000</strong> &nbsp;÷&nbsp; <strong>60 kotak</strong> (Potong satu sifar pada kedua-dua nombor)</div>",
+        guide: "<strong>🧭 Langkah Penyelesaian:</strong><br>1. 1.8 juta = 1,800,000.<br>2. Bahagikan: 1,800,000 ÷ 60.<br>3. 180,000 ÷ 6 = 30,000.",
+        options: ["3,000", "30,000", "300,000", "300"],
         ans: 1,
-        explain: "1 bahagian = 6 pelekat. Ali ada 4 × 6 = 24 keping pelekat."
+        explain: "1,800,000 ÷ 60 = 30,000 keping setiap kotak."
       }
     ],
     quiz: [
-      { q: "Kuiz 1: Permudahkan nisbah 12 : 16.", options: ["2 : 3", "3 : 4", "4 : 6", "6 : 8"], ans: 1, explain: "Bahagi kedua-dua nombor dengan 4 untuk mendapat 3 : 4." },
-      { q: "Kuiz 2: Bahagikan RM 45 mengikut nisbah 2 : 3. Cari bahagian yang lebih kecil.", options: ["RM 15", "RM 18", "RM 27", "RM 9"], ans: 1, explain: "45 ÷ 5 = 9. Bahagian kecil = 2 × 9 = RM 18." },
-      { q: "Kuiz 3: Permudahkan nisbah 14 guli merah kepada 21 guli biru.", options: ["2 : 3", "3 : 2", "7 : 10", "14 : 21"], ans: 0, explain: "Bahagi kedua-dua nombor dengan 7 untuk mendapat 2 : 3." },
-      { q: "Kuiz 4: Jika 3 : 5 = x : 25, cari nilai x.", options: ["10", "12", "15", "20"], ans: 2, explain: "5 × 5 = 25, maka 3 × 5 = 15." },
-      { q: "Kuiz 5: Dua nombor dalam nisbah 5 : 2 mempunyai hasil tambah 49. Cari nombor yang lebih besar.", options: ["14", "25", "35", "40"], ans: 2, explain: "49 ÷ 7 = 7. Nombor besar = 5 × 7 = 35." },
-      { q: "Kuiz 6: 3 biji telur digunakan untuk membuat 12 keping penkek. Berapa biji telur untuk 20 keping penkek?", options: ["4 biji", "5 biji", "6 biji", "8 biji"], ans: 1, explain: "1 biji telur untuk 4 penkek. 20 ÷ 4 = 5 biji telur." },
-      { q: "Kuiz 7: Permudahkan nisbah 500 g : 2 kg. (Petunjuk: Tukar kg kepada g dahulu)", options: ["250 : 1", "1 : 4", "5 : 2", "1 : 40"], ans: 1, explain: "2 kg = 2000 g. Nisbah 500 : 2000 = 1 : 4." },
-      { q: "Kuiz 8: Ben dan Sam berkongsi kad mengikut nisbah 3 : 8. Sam mendapat 25 kad lebih daripada Ben. Berapakah kad Ben?", options: ["15 kad", "20 kad", "25 kad", "40 kad"], ans: 0, explain: "Beza 5 bahagian = 25 → 1 bahagian = 5. Ben = 3 × 5 = 15 kad." },
-      { q: "Kuiz 9: Sudut dalam sebuah segi tiga mengikut nisbah 1 : 2 : 3. Cari sudut paling besar. (Jumlah sudut segi tiga = 180°)", options: ["60°", "90°", "120°", "30°"], ans: 1, explain: "180° ÷ 6 = 30°. Sudut terbesar = 3 × 30° = 90°." },
-      { q: "Kuiz 10: Reben sepanjang 72 cm dipotong mengikut nisbah 4 : 5. Cari panjang bahagian yang lebih pendek.", options: ["32 cm", "36 cm", "40 cm", "28 cm"], ans: 0, explain: "72 ÷ 9 = 8 cm. Bahagian pendek = 4 × 8 = 32 cm." }
+      { q: "Kuiz 1: Tulis 4,600,000 dalam perpuluhan juta.", options: ["0.46 juta", "4.06 juta", "4.6 juta", "46 juta"], ans: 2, explain: "4,600,000 ÷ 1,000,000 = 4.6 juta." },
+      { q: "Kuiz 2: Nyatakan 3/5 juta dalam nombor bulat.", options: ["350,000", "600,000", "750,000", "800,000"], ans: 1, explain: "1/5 juta = 200,000, maka 3/5 juta = 600,000." },
+      { q: "Kuiz 3: Pilih nombor gubahan (bukan nombor perdana) di bawah.", options: ["19", "23", "31", "39"], ans: 3, explain: "39 boleh dibahagi dengan 3 (3 × 13 = 39), maka 39 ialah nombor gubahan." },
+      { q: "Kuiz 4: Hitung: 2.5 juta − 850,000 = ?", options: ["1,650,000", "1,750,000", "2,350,000", "1,550,000"], ans: 0, explain: "2,500,000 − 850,000 = 1,650,000." },
+      { q: "Kuiz 5: Selesaikan: (1.4 juta + 600,000) ÷ 4 = ?", options: ["400,000", "500,000", "650,000", "2,000,000"], ans: 1, explain: "Dalam kurungan = 2,000,000. Dibahagi 4 = 500,000." },
+      { q: "Kuiz 6: Apakah nilai tempat bagi digit 7 dalam 5,720,400?", options: ["Ratus ribu", "Puluh ribu", "Juta", "Ribu"], ans: 0, explain: "Digit 7 berada di kedudukan ratus ribu (700,000)." },
+      { q: "Kuiz 7: Bundarkan 3,482,910 kepada ratus ribu terdekat.", options: ["3,400,000", "3,480,000", "3,500,000", "4,000,000"], ans: 2, explain: "Digit puluh ribu ialah 8 (≥ 5), jadi tambah 1 pada ratus ribu → 3,500,000." },
+      { q: "Kuiz 8: Hasil tambah semua nombor perdana antara 10 hingga 20 ialah:", options: ["49", "60", "62", "77"], ans: 1, explain: "Nombor perdana antara 10 dan 20 ialah 11 + 13 + 17 + 19 = 60." },
+      { q: "Kuiz 9: 4 × 0.75 juta = ?", options: ["2.5 juta", "3 juta", "3.25 juta", "300,000"], ans: 1, explain: "4 × 750,000 = 3,000,000 (3 juta)." },
+      { q: "Kuiz 10: Sebuah syarikat mencetak 2.1 juta risalah dan mengedarkan 1 3/4 juta. Berapa baki risalah?", options: ["250,000", "350,000", "450,000", "1,350,000"], ans: 1, explain: "2,100,000 − 1,750,000 = 350,000." }
+    ]
+  },
+  {
+    title: "Tajuk 2: Pecahan, Perpuluhan dan Peratus",
+    lessons: [
+      {
+        q: "Latihan 1: Hitung: 3/4 ÷ 3 = ?",
+        visual: "<div>Membahagi dengan <strong>3</strong> adalah sama dengan mendarab dengan <strong>1/3</strong>!</div>",
+        guide: "<strong>🧭 Langkah Penyelesaian:</strong><br>1. Tukar bahagi kepada darab dan songsangkan nombor kedua: 3/4 × 1/3.<br>2. Darab pengangka dan penyebut: 3/12.<br>3. Permudahkan (bahagi 3): 1/4.",
+        options: ["1/4", "9/4", "1/12", "3/7"],
+        ans: 0,
+        explain: "3/4 ÷ 3 = 3/4 × 1/3 = 3/12 = 1/4."
+      },
+      {
+        q: "Latihan 2: Selesaikan: 1/2 ÷ 1/4 = ?",
+        visual: "<div>Berapa banyak kepingan <strong>1/4</strong> yang muat di dalam <strong>1/2</strong>? Jawapannya 2!</div>",
+        guide: "<strong>🧭 Langkah Penyelesaian:</strong><br>1. Kekalkan pecahan pertama: 1/2.<br>2. Tukar ÷ kepada × dan terbalikkan 1/4 menjadi 4/1.<br>3. Hitung: 1/2 × 4/1 = 4/2 = 2.",
+        options: ["1/8", "1/2", "2", "4"],
+        ans: 2,
+        explain: "1/2 × 4/1 = 4/2 = 2."
+      },
+      {
+        q: "Latihan 3: Hitung: 2.4 × 1.5 = ?",
+        visual: "<div>Darab seperti nombor bulat <strong>24 × 15 = 360</strong>, kemudian kira jumlah tempat perpuluhan (1 + 1 = 2).</div>",
+        guide: "<strong>🧭 Langkah Penyelesaian:</strong><br>1. 24 × 15 = 360.<br>2. Ada 2 angka di belakang titik perpuluhan (2.4 dan 1.5).<br>3. Letakkan titik 2 langkah dari kanan: 3.60 (atau 3.6).",
+        options: ["0.36", "3.6", "36.0", "3.06"],
+        ans: 1,
+        explain: "24 × 15 = 360. Dengan 2 tempat perpuluhan, jawapannya ialah 3.6."
+      },
+      {
+        q: "Latihan 4: Berapakah 130% daripada RM 200?",
+        visual: "<div><strong>100%</strong> = RM 200 (harga penuh) &nbsp;|&nbsp; <strong>30%</strong> = 30/100 × RM 200 = RM 60</div>",
+        guide: "<strong>🧭 Langkah Penyelesaian:</strong><br>1. 130% bermaksud 130/100.<br>2. Darab dengan 200: (130 ÷ 100) × 200.<br>3. 130 × 2 = RM 260.",
+        options: ["RM 60", "RM 130", "RM 230", "RM 260"],
+        ans: 3,
+        explain: "130/100 × RM 200 = RM 260."
+      },
+      {
+        q: "Latihan 5: Harga asal beg ialah RM 80. Selepas diskaun 15%, berapakah harga baharunya?",
+        visual: "<div>Bayar <strong>85%</strong> sahaja (100% − 15%) atau tolak nilai diskaun daripada RM 80.</div>",
+        guide: "<strong>🧭 Langkah Penyelesaian:</strong><br>1. Kira diskaun: 15/100 × RM 80 = RM 12.<br>2. Tolak diskaun: RM 80 − RM 12 = RM 68.",
+        options: ["RM 12", "RM 65", "RM 68", "RM 72"],
+        ans: 2,
+        explain: "Diskaun = RM 12. Harga selepas diskaun = RM 80 − RM 12 = RM 68."
+      }
+    ],
+    quiz: [
+      { q: "Kuiz 1: Hitung 4/5 ÷ 2.", options: ["2/5", "8/5", "4/10", "1/5"], ans: 0, explain: "4/5 × 1/2 = 4/10 = 2/5." },
+      { q: "Kuiz 2: Hitung 3/4 ÷ 3/8.", options: ["9/32", "1/2", "2", "4"], ans: 2, explain: "3/4 × 8/3 = 24/12 = 2." },
+      { q: "Kuiz 3: Selesaikan: 3.2 × 0.4 = ?", options: ["12.8", "1.28", "0.128", "1.08"], ans: 1, explain: "32 × 4 = 128, dengan 2 tempat perpuluhan → 1.28." },
+      { q: "Kuiz 4: Hitung: 4.8 ÷ 0.6 = ?", options: ["0.8", "8", "80", "4.2"], ans: 1, explain: "4.8 ÷ 0.6 sama dengan 48 ÷ 6 = 8." },
+      { q: "Kuiz 5: Tukarkan 1.45 kepada peratus.", options: ["14.5%", "145%", "1.45%", "1450%"], ans: 1, explain: "1.45 × 100% = 145%." },
+      { q: "Kuiz 6: Hitung 120% daripada 50 kg.", options: ["55 kg", "60 kg", "62 kg", "70 kg"], ans: 1, explain: "120/100 × 50 = 60 kg." },
+      { q: "Kuiz 7: Sebanyak 2 1/2 liter jus dituang sama banyak ke dalam 5 gelas. Berapa liter setiap gelas?", options: ["1/2 liter", "1/4 liter", "2/5 liter", "1 liter"], ans: 0, explain: "5/2 ÷ 5 = 5/2 × 1/5 = 1/2 liter." },
+      { q: "Kuiz 8: Harga kasut RM 150 dinaikkan sebanyak 20%. Berapakah harga baharunya?", options: ["RM 170", "RM 180", "RM 130", "RM 30"], ans: 1, explain: "Kenaikan = 20% × 150 = RM 30. Harga baharu = RM 150 + RM 30 = RM 180." },
+      { q: "Kuiz 9: Selesaikan: 1.5 ÷ 0.3 + 2.4 = ?", options: ["2.9", "7.4", "5.4", "29"], ans: 1, explain: "1.5 ÷ 0.3 = 5. Kemudian 5 + 2.4 = 7.4." },
+      { q: "Kuiz 10: Berat Ali ialah 40 kg. Berat adiknya ialah 75% daripada berat Ali. Hitung jumlah berat mereka.", options: ["30 kg", "65 kg", "70 kg", "75 kg"], ans: 2, explain: "Berat adik = 75% × 40 = 30 kg. Jumlah = 40 + 30 = 70 kg." }
     ]
   }
 ];
