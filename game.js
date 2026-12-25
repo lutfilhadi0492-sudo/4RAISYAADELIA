@@ -3,14 +3,42 @@ let mode = "lesson";
 let qIdx = 0;
 let quizScore = 0;
 
-function init() {
+// Muat rekod kemajuan daripada pelayar (LocalStorage)
+let progressData = JSON.parse(localStorage.getItem("mathLabProgress")) || {};
+
+function saveProgress(index, score) {
+  const prevBest = progressData[index]?.bestScore || 0;
+  const bestScore = Math.max(prevBest, score);
+  progressData[index] = {
+    bestScore: bestScore,
+    mastered: bestScore >= 7
+  };
+  localStorage.setItem("mathLabProgress", JSON.stringify(progressData));
+  refreshDropdown();
+}
+
+function refreshDropdown() {
   const sel = document.getElementById("chapterSelect");
+  const currentVal = sel.value || 0;
+  sel.innerHTML = "";
   textbook.forEach((ch, i) => {
     const opt = document.createElement("option");
     opt.value = i;
-    opt.textContent = ch.title;
+    const rec = progressData[i];
+    if (rec && rec.mastered) {
+      opt.textContent = `✅ ${ch.title} (${rec.bestScore}/10)`;
+    } else if (rec) {
+      opt.textContent = `📝 ${ch.title} (Terbaik: ${rec.bestScore}/10)`;
+    } else {
+      opt.textContent = ch.title;
+    }
     sel.appendChild(opt);
   });
+  sel.value = currentVal;
+}
+
+function init() {
+  refreshDropdown();
   loadChapter(0);
 }
 
@@ -90,15 +118,27 @@ function advance() {
       </div>`;
   } else {
     document.getElementById("progressFill").style.width = "100%";
+    saveProgress(chapIdx, quizScore);
     const passed = quizScore >= 7;
+    const nextChap = chapIdx + 1;
+    const hasNext = nextChap < textbook.length;
+
     document.getElementById("contentArea").innerHTML = `
       <div class="summary">
         <h2>${passed ? "🏆 Tahniah, Bab Dikuasai!" : "📚 Teruskan Berlatih!"}</h2>
         <div class="big-score">${quizScore} / 10</div>
-        <p>${passed ? "Hebat! Anda sudah bersedia untuk bab buku teks yang seterusnya." : "Sila ulang kaji 5 latihan berpandu dan cuba kuiz semula untuk capai sekurang-kurangnya 7/10!"}</p>
-        <button style="background:var(--accent); color:#0f172a; margin-top:12px;" onclick="loadChapter(${chapIdx})">Ulang Semula Bab ↻</button>
+        <p>${passed ? "Rekod kemajuan anda telah disimpan!" : "Sila ulang kaji 5 latihan berpandu dan cuba kuiz semula untuk capai sekurang-kurangnya 7/10!"}</p>
+        <div style="display:flex; gap:10px; justify-content:center; margin-top:14px; flex-wrap:wrap;">
+          <button style="background:#334155;" onclick="loadChapter(${chapIdx})">Ulang Semula Bab ↻</button>
+          ${passed && hasNext ? `<button style="background:var(--success); color:#0f172a;" onclick="goNextChapter(${nextChap})">Tajuk Seterusnya →</button>` : ""}
+        </div>
       </div>`;
   }
+}
+
+function goNextChapter(nextIdx) {
+  document.getElementById("chapterSelect").value = nextIdx;
+  loadChapter(nextIdx);
 }
 
 function startQuiz() {
